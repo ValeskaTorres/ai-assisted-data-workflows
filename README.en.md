@@ -48,4 +48,4 @@ Claude (skills, Projects and connectors) · Google Sheets · Python
 
 ## What I learned
 
-<!-- Write 2–3 sentences in your own words. -->
+I learned that AI speeds up data preparation a lot, but it is only reliable when there are clear rules about what it can and cannot do. Keeping the source read-only, requiring approval before any write and recording where each value came from became my way of working with AI. Writing prompts is also organizing information: the more explicit the instruction, the more predictable the result.

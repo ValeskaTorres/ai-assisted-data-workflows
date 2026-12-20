@@ -48,4 +48,4 @@ Claude (skills, Projetos e conectores) · Google Sheets · Python
 
 ## O que aprendi
 
-<!-- Escreva 2 ou 3 frases com as suas palavras. -->
+Aprendi que a IA acelera muito a preparação de dados, mas só é confiável quando existem regras claras sobre o que ela pode e não pode fazer. Manter a fonte somente leitura, exigir aprovação antes de qualquer gravação e registrar a origem de cada valor virou a minha forma de trabalhar com IA. Escrever prompts também é organizar informação: quanto mais explícita a instrução, mais previsível o resultado.
